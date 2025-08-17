@@ -1,0 +1,94 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model DepartmentDetailsViewModel
+@{
+    ViewBag.Title = "Department Details";  
+    Layout = "DetailsLayout";  // Assuming you have a layout for details pages
+}
+
+
+    <div class="container">
+        <div class="header">
+            <a class="back-button" asp-action="Index" >← Back to List</a>
+            <br />
+            <br />
+            <h1 id="departmentName">@Model.Name</h1>
+            <div class="department-code" id="departmentCode">@Model.Code</div>
+        </div>
+
+        <div class="content">
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-label">Department ID</div>
+                    <div class="detail-value" id="departmentId">@Model.Id</div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-label">Department Code</div>
+                <div class="detail-value code" id="departmentCodeDetail">@Model.Code</div>
+                </div>
+
+                <div class="detail-card full-width">
+                    <div class="detail-label">Department Name</div>
+                    <div class="detail-value" id="departmentNameDetail">@Model.Name</div>
+                </div>
+
+                <div class="detail-card full-width">
+                    <div class="detail-label">Description</div>
+                    <div class="detail-value" id="departmentDescription">
+                        @Model.Description
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-label">Creation Date</div>
+                    <div class="detail-value date" id="creationDate">@Model.CreationDate</div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-label">Status</div>
+                    <div class="detail-value">
+                        <span class="status-badge">Active</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="audit-info">
+                <div class="audit-title">Audit Information</div>
+                <div class="audit-grid">
+                    <div class="audit-item">
+                        <div class="detail-label">@Html.DisplayNameFor(D=>D.CreatedBy)</div>
+                        <div class="detail-value" id="createdBy">@Model.CreatedBy</div>
+                    </div>
+                    <div class="audit-item">
+                    <div class="detail-label">@Html.DisplayNameFor(D => D.CreatedOn)</div>
+                    <div class="detail-value date" id="createdOn">@Model.CreatedOn</div>
+                    </div>
+                    <div class="audit-item">
+                        <div class="detail-label">Last Modified By</div>
+                        <div class="detail-value" id="lastModifiedBy">@Model.LastModifiedBy</div>
+                    </div>
+                    </div>
+                    <div class="audit-item">
+                        <div class="detail-label">Last Modified On</div>
+                        <div class="detail-value date" id="lastModifiedOn">@Model.LastModifiedOn</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions-section m-4">
+                <button class="btn btn-update" >
+                    📝 Update Department
+                </button>
+                <button class="btn btn-delete" >
+                    🗑️ Delete Department
+                </button>
+                <a class="btn btn-back" asp-action="Index" >
+                    ← Back to List
+                </a>
+            </div>
+        </div>
+    
+
+   

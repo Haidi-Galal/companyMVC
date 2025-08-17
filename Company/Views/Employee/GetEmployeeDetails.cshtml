@@ -1,0 +1,151 @@
+﻿@using Company.ViewModels.Employee
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Employee Details";
+    Layout = "detailsemplayout";
+}
+@model EmployeeDetailsViewModel
+
+
+    <div class="container">
+        <div class="header">
+            <h1>Employee Management System</h1>
+            <p>Employee Details & Information</p>
+        </div>
+
+
+        <div class="content">
+            <div class="employee-card">
+                <div class="profile-section">
+                    <div class="avatar" id="avatar">JD</div>
+                    <div class="full-name" id="fullName">@Model.FullName</div>
+                    <div class="employee-id">Employee ID: <span id="employeeId">@Model.Id</span></div>
+                    <div class="status-badge status-active" id="statusBadge">@Model.IsActive</div>
+                </div>
+
+                <div class="details-section">
+                    <div class="detail-group">
+                        <span class="detail-label">First Name</span>
+                        <div class="detail-value" id="firstName">@Model.FirstName</div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Last Name</span>
+                        <div class="detail-value" id="lastName">@Model.LastName</div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Age</span>
+                        <div class="detail-value" id="age">@Model.Age</div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Gender</span>
+                        <div class="detail-value">
+                            <span id="gender">@Model.Gender</span>
+                            <span class="gender-badge gender-male" id="genderBadge">@Model.Gender</span>
+                        </div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Employee Type</span>
+                        <div class="detail-value">
+                            <span id="employeeType">Full Time</span>
+                            <span class="type-badge type-fulltime" id="typeBadge">@Model.EmployeeType</span>
+                        </div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Hire Date</span>
+                        <div class="detail-value" id="hireDate">@Model.HireDate</div>
+                    </div>
+
+                    <div class="detail-group">
+                        <span class="detail-label">Years of Experience</span>
+                        <div class="detail-value" id="yearsExp">@Model.YearsOfExperience Years</div>
+                    </div>
+
+                    <div class="detail-group salary-highlight">
+                        <span class="detail-label" style="color: white; opacity: 0.9;">Monthly Salary</span>
+                        <div style="font-size: 1.5rem; margin-top: 5px;">$<span id="salary">@Model.Salary</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="section-title">Contact Information</div>
+                <div class="department-grid">
+                    <div class="detail-group">
+                        <span class="detail-label">Email Address</span>
+                        <div class="detail-value" id="email">@Model.Email</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Phone Number</span>
+                        <div class="detail-value" id="phone">@Model.PhoneNumber</div>
+                    </div>
+                    <div class="detail-group" style="grid-column: 1 / -1;">
+                        <span class="detail-label">Address</span>
+                        <div class="detail-value" id="address">@Model.Address</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="department-section">
+                <div class="section-title">Department Information</div>
+                <div class="department-grid">
+                    <div class="detail-group">
+                        <span class="detail-label">Department Name</span>
+                        <div class="detail-value" id="deptName">@Model.DepartmentName</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Department Code</span>
+                        <div class="detail-value" id="deptCode">@Model.DepartmentCode</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Department ID</span>
+                        <div class="detail-value" id="deptId">@Model.DepartmentId</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="management-section">
+                <div class="section-title">Management Information</div>
+                <div class="management-grid">
+                    <div class="detail-group">
+                        <span class="detail-label">Manager Name</span>
+                        <div class="detail-value" id="managerName">@Model.ManagerName</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Manager ID</span>
+                        <div class="detail-value" id="managerId">@Model.ManagerId</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="audit-section">
+                <div class="section-title">Audit Information</div>
+                <div class="audit-grid">
+                    <div class="detail-group">
+                        <span class="detail-label">Created By</span>
+                        <div class="detail-value" id="createdBy">@Model.CreatedBy</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Created On</span>
+                        <div class="detail-value" id="createdOn">@Model.CreatedBy</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Last Modified By</span>
+                        <div class="detail-value" id="modifiedBy">@Model.LastModifiedBy</div>
+                    </div>
+                    <div class="detail-group">
+                        <span class="detail-label">Last Modified On</span>
+                        <div class="detail-value" id="modifiedOn">@Model.LastModifiedOn</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+

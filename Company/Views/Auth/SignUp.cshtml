@@ -1,0 +1,133 @@
+﻿@model User
+
+@{
+     Layout = "AuthLayout";
+}
+
+<!-- Signup Form -->
+<div class="container">
+    <div class="form-container">
+        <div class="form-toggle">
+            <button class="@((bool)ViewData["isActive"]! == true ? "toggle-btn active" : "toggle-btn")" onclick="switchForm('login')">Login</button>
+            <button class="@((bool)ViewData["isActive"]! == false ? "toggle-btn active" : "toggle-btn")" onclick="switchForm('signup')">Sign Up</button>
+        </div>
+        <div asp-validation-summary="All"></div>
+        <form class="form" id="signupForm" asp-action="SignUp">
+            <h2 class="form-title">Create Account</h2>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label asp-for="FirstName">First Name</label>
+                    <input asp-for="FirstName" id="firstName" required>
+                    <div class="error-message" id="firstNameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="LastName">Last Name</label>
+                    <input asp-for="LastName" id="lastName" required>
+                    <div class="error-message" id="lastNameError"></div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="UserName">Username</label>
+                <input asp-for="UserName" id="username" required>
+                <div class="error-message" id="usernameError"></div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Email">Email</label>
+                <input type="email" asp-for="Email" id="signupEmail" required>
+                <div class="error-message" id="signupEmailError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="signupPassword">Password</label>
+                <input type="password" asp-for="Password" id="signupPassword" required>
+                <div class="error-message" id="signupPasswordError"></div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ConfirmPassword">Confirm Password</label>
+                <input type="password" asp-for="ConfirmPassword" id="confirmPassword" required>
+                <div class="error-message" id="confirmPasswordError"></div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" asp-for="IsAgree" id="agreeTerms" required>
+                <label asp-for="IsAgree" class="checkbox-label">I agree to the Terms and Conditions</label>
+            </div>
+
+            <button type="submit" class="submit-btn">Create Account</button>
+        </form>
+ 
+        <form class="form active" id="loginForm" asp-action="SignIn">
+            <h2 class="form-title">Welcome Back</h2>
+            <div class="form-group">
+                <label asp-for="SignInModel.UserEmail">Email</label>
+                <input type="email"  asp-for="SignInModel.UserEmail" required>
+                <div class="error-message" id="loginEmailError"></div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="SignInModel.UserPassword" >Password</label>
+                <input type="password"  asp-for="SignInModel.UserPassword" required>
+                <div class="error-message" id="loginPasswordError"></div>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" asp-for="SignInModel.RememberMe"  required>
+                <label asp-for="SignInModel.RememberMe" class="checkbox-label">Remember me</label>
+            </div>
+            <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+
+        
+    </div>
+</div>
+
+<script>
+    function switchForm(formType) {
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+        const toggleBtns = document.querySelectorAll('.toggle-btn');
+
+        // Remove active classes
+        toggleBtns.forEach(btn => btn.classList.remove('active'));
+        loginForm.classList.remove('active');
+        signupForm.classList.remove('active');
+
+        // Add active class to selected form and button
+        if (formType === 'login') {
+            loginForm.classList.add('active');
+            toggleBtns[0].classList.add('active');
+        } else {
+            signupForm.classList.add('active');
+            toggleBtns[1].classList.add('active');
+        }
+    }
+
+    // Form validation
+
+
+    function showError(elementId, message) {
+        const errorElement = document.getElementById(elementId);
+        errorElement.textContent = message;
+        errorElement.style.display = 'block';
+    }
+
+    function isValidEmail(email) {
+        const emailRegex = /^[^\s]+[^\s]+\.[^\s]+$/;
+        return emailRegex.test(email);
+    }
+
+    // Add smooth focus animations
+    document.querySelectorAll('input').forEach(input => {
+        input.addEventListener('focus', function () {
+            this.parentElement.style.transform = 'scale(1.02)';
+        });
+
+        input.addEventListener('blur', function () {
+            this.parentElement.style.transform = 'scale(1)';
+        });
+    });
+</script>

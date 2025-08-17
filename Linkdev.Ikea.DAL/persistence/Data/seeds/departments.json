@@ -1,0 +1,25 @@
+[{
+        "code": "DEP3030",
+        "name": "Sales",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "creationDate": "2010-10-10",
+        "createdBy": "",
+        "lastModifiedBy": ""
+    },
+    {
+        "code": "DEP2020",
+        "name": "Media",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "creationDate": "2000-08-22",
+        "createdBy": "",
+        "lastModifiedBy": ""
+    },
+    {
+        "code": "DEP4040",
+        "name": "Markting",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
+        "creationDate": "2005-01-20",
+        "createdBy": "",
+        "lastModifiedBy": ""
+    }
+]

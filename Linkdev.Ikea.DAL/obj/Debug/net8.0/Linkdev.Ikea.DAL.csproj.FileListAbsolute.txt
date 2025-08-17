@@ -1,0 +1,14 @@
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\bin\Debug\net8.0\Linkdev.Ikea.DAL.deps.json
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\bin\Debug\net8.0\Linkdev.Ikea.DAL.runtimeconfig.json
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\bin\Debug\net8.0\Linkdev.Ikea.DAL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\bin\Debug\net8.0\Linkdev.Ikea.DAL.pdb
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.csproj.AssemblyReference.cache
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.AssemblyInfoInputs.cache
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.AssemblyInfo.cs
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.csproj.CoreCompileInputs.cache
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\refint\Linkdev.Ikea.DAL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.pdb
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\Linkdev.Ikea.DAL.genruntimeconfig.cache
+D:\final mvc&API\Company\Linkdev.Ikea.DAL\obj\Debug\net8.0\ref\Linkdev.Ikea.DAL.dll

@@ -1,0 +1,1588 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\final mvc\u0026API\\Company\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\detailsemplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\detailsemplayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\employee\\getemployeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\employee\\getemployeedetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\services\\employeeservice\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\services\\employeeservice\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\repoistories\\genericrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\repoistories\\genericrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\employee\\employeedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\employee\\employeedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\depedencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\depedencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\wwwroot\\css\\empdetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\wwwroot\\css\\empdetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\employeedtos\\employeedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\employeedtos\\employeedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\employee\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\employee\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\common\\queryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\common\\queryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\employee\\paginatedemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\employee\\paginatedemployeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\_emoloyeeindexlayout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\_emoloyeeindexlayout1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\partialviewlists.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\partialviewlists.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\wwwroot\\css\\employeeindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\wwwroot\\css\\employeeindex.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\_layout2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\_layout2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\common\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\common\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\services\\employeeservice\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\services\\employeeservice\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\interfaces\\igenericrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\interfaces\\igenericrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\employeedtos\\employeecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\repoistories\\departmentrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\repoistories\\departmentrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\repoistories\\employeerepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\repoistories\\employeerepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\interfaces\\iemployeerepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\interfaces\\iemployeerepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\employeedtos\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\employeedtos\\employeeupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\entities\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\entities\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\dbinitializer\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\dbinitializer\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\interfaces\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\interfaces\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\extensions\\initializedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\extensions\\initializedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\user\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\user\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\user\\signinmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\user\\signinmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\department\\createdepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\department\\createdepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\createlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\createlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\auth\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\auth\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\wwwroot\\css\\sign.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\wwwroot\\css\\sign.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\linkdev.ikea.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\linkdev.ikea.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\interfaces\\idepartmentrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\interfaces\\idepartmentrepoistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\entities\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\entities\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\seeds\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\seeds\\employees.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\genderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\genderconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\configurations\\common\\baseconfiguarations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\configurations\\common\\baseconfiguarations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\employeetypeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\employeetypeconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\common\\entities\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\common\\entities\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\seeds\\departments.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\seeds\\departments.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\configurations\\departmentconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\configurations\\departmentconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\configurations\\common\\baseauidtableconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\configurations\\common\\baseauidtableconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\updatedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\updatedepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\department\\updatedepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\department\\updatedepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\department\\createdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\department\\createdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\views\\shared\\detailslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\views\\shared\\detailslayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\wwwroot\\css\\details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\wwwroot\\css\\details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\department\\departmentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\department\\departmentdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\department\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\department\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\wwwroot\\css\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\createdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\createdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.bll\\models\\departmentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311AAC60-41C0-43FC-9D8A-E8E61F460DA3}|Linkdev.Ikea.BLL\\Linkdev.Ikea.BLL.csproj|solutionrelative:linkdev.ikea.bll\\models\\departmentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\migrations\\20250720223424_database start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\migrations\\20250720223424_database start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|d:\\final mvc\u0026api\\company\\company\\viewmodels\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E45E93-F129-47B4-97E2-8322BE6A218F}|Company\\Company.csproj|solutionrelative:company\\viewmodels\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|d:\\final mvc\u0026api\\company\\linkdev.ikea.dal\\persistence\\data\\migrations\\20250728010514_addidentitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1454618F-DCA8-4E37-8054-FBB5781A9206}|Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj|solutionrelative:linkdev.ikea.dal\\persistence\\data\\migrations\\20250728010514_addidentitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetEmployeeDetails.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Employee\\GetEmployeeDetails.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Employee\\GetEmployeeDetails.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Employee\\GetEmployeeDetails.cshtml",
+              "RelativeToolTip": "Company\\Views\\Employee\\GetEmployeeDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:13:22.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Company\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAADQAAAAAMzMzMzMrwDYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T00:16:43.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Company\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAIkAAAAAMzMzMzMbwJQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T15:39:50.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\EmployeeService\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\services\\EmployeeService\\EmployeeService.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\EmployeeService\\EmployeeService.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\services\\EmployeeService\\EmployeeService.cs",
+              "ViewState": "AgIAAHsAAACYmZmZmZkiwJIAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T20:54:50.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "detailsemplayout.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\detailsemplayout.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\detailsemplayout.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\detailsemplayout.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\detailsemplayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:35:01.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Company\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAGUAAAAAMjMzMzMXwGsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:38:00.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenericRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\GenericRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\repoistories\\GenericRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\GenericRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\repoistories\\GenericRepoistory.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAtwHUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T18:53:49.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\EmployeeDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Employee\\EmployeeDetailsViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\EmployeeDetailsViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Employee\\EmployeeDetailsViewModel.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T17:21:47.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:42:28.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepedencyInjection.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\DepedencyInjection.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\DepedencyInjection.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\DepedencyInjection.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\DepedencyInjection.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T00:50:36.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\DependencyInjection.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\DependencyInjection.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\DependencyInjection.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwBsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T21:04:15.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Company\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T00:46:19.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "empdetails.css",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\empdetails.css",
+              "RelativeDocumentMoniker": "Company\\wwwroot\\css\\empdetails.css",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\empdetails.css",
+              "RelativeToolTip": "Company\\wwwroot\\css\\empdetails.css",
+              "ViewState": "AgIAANQAAAAAMzMzMzMrwOEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-12T19:32:35.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeDetailsDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDetailsDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDetailsDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDetailsDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:32:52.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\EmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Employee\\EmployeeViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\EmployeeViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Employee\\EmployeeViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAB8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:54:39.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\Entities\\Department.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\Department.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\Entities\\Department.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:29:34.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\Entities\\Employee.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\Employee.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\Entities\\Employee.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wBkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:42:06.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QueryParams.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\common\\QueryParams.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\common\\QueryParams.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\common\\QueryParams.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\common\\QueryParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T23:33:41.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PaginatedEmployeeViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\PaginatedEmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Employee\\PaginatedEmployeeViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee\\PaginatedEmployeeViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Employee\\PaginatedEmployeeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:47:15.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "details.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\details.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Department\\details.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\details.cshtml",
+              "RelativeToolTip": "Company\\Views\\Department\\details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T13:49:22.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Company\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAA0AAAAANDMzMzPjvwYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T00:16:04.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_EmoloyeeIndexLayout1.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_EmoloyeeIndexLayout1.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\_EmoloyeeIndexLayout1.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_EmoloyeeIndexLayout1.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\_EmoloyeeIndexLayout1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T19:49:14.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "partialviewlists.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\partialviewlists.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\partialviewlists.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\partialviewlists.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\partialviewlists.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T23:23:26.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA0AAACAMzMzMzMLwB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T00:51:49.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmployeeIndex.css",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\EmployeeIndex.css",
+              "RelativeDocumentMoniker": "Company\\wwwroot\\css\\EmployeeIndex.css",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\EmployeeIndex.css",
+              "RelativeToolTip": "Company\\wwwroot\\css\\EmployeeIndex.css",
+              "ViewState": "AgIAAKIAAAAAZWZmZmYkwAgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-10T19:45:37.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout2.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_Layout2.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\_Layout2.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_Layout2.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\_Layout2.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T01:42:46.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:12:08.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\common\\Pagination.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\common\\Pagination.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\common\\Pagination.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\common\\Pagination.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T23:18:19.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\EmployeeService\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\services\\EmployeeService\\IEmployeeService.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\EmployeeService\\IEmployeeService.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\services\\EmployeeService\\IEmployeeService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:47:06.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Program.cs",
+              "RelativeDocumentMoniker": "Company\\Program.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Program.cs",
+              "RelativeToolTip": "Company\\Program.cs",
+              "ViewState": "AgIAAD0AAABgMzMzMzMrwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T16:14:55.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IGenericRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IGenericRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\interfaces\\IGenericRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IGenericRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\interfaces\\IGenericRepoistory.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T18:48:06.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmployeeCreateDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeCreateDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeCreateDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeCreateDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeCreateDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:17:28.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DepartmentRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\DepartmentRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\repoistories\\DepartmentRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\DepartmentRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\repoistories\\DepartmentRepoistory.cs",
+              "ViewState": "AgIAABgAAACAZmZmZmYkwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T12:57:59.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\services\\DepartmentService.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\DepartmentService.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\services\\DepartmentService.cs",
+              "ViewState": "AgIAABoAAAAALjMzMzPzvyIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:44:22.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EmployeeRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\EmployeeRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\repoistories\\EmployeeRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\repoistories\\EmployeeRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\repoistories\\EmployeeRepoistory.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T19:06:20.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IEmployeeRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IEmployeeRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\interfaces\\IEmployeeRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IEmployeeRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\interfaces\\IEmployeeRepoistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T19:04:58.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EmployeeUpdateDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeUpdateDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeUpdateDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeUpdateDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\EmployeeDtos\\EmployeeUpdateDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:26:02.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Company\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T01:09:52.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BaseAuditableEntity.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\BaseAuditableEntity.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\Entities\\BaseAuditableEntity.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\BaseAuditableEntity.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\Entities\\BaseAuditableEntity.cs",
+              "ViewState": "AgIAAAcAAAAwMzMzMzMrwA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:01:21.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "InitializeDb.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Extensions\\InitializeDb.cs",
+              "RelativeDocumentMoniker": "Company\\Extensions\\InitializeDb.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Extensions\\InitializeDb.cs",
+              "RelativeToolTip": "Company\\Extensions\\InitializeDb.cs",
+              "ViewState": "AgIAAAEAAAAAMzMzMzMLwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T03:43:38.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\dbinitializer\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\dbinitializer\\DbInitializer.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\dbinitializer\\DbInitializer.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\dbinitializer\\DbInitializer.cs",
+              "ViewState": "AgIAABwAAADAzMzMzMwuwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T02:49:08.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IDbInitializer.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IDbInitializer.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\interfaces\\IDbInitializer.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IDbInitializer.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\interfaces\\IDbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T02:45:20.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Company\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T00:47:10.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T23:29:31.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\User\\User.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\User\\User.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\User\\User.cs",
+              "RelativeToolTip": "Company\\ViewModels\\User\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAABQwA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T17:25:40.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Auth\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Auth\\SignUp.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Auth\\SignUp.cshtml",
+              "RelativeToolTip": "Company\\Views\\Auth\\SignUp.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwEwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-28T01:10:47.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AuthLayout.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\AuthLayout.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\AuthLayout.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\AuthLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-28T01:23:23.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SignInModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\User\\SignInModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\User\\SignInModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\User\\SignInModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\User\\SignInModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T03:43:12.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\appsettings.json",
+              "RelativeDocumentMoniker": "Company\\appsettings.json",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\appsettings.json",
+              "RelativeToolTip": "Company\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-20T20:57:57.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T01:30:35.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CreateDepartment.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\CreateDepartment.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Department\\CreateDepartment.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\CreateDepartment.cshtml",
+              "RelativeToolTip": "Company\\Views\\Department\\CreateDepartment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T19:36:02.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateLayout.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\CreateLayout.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\CreateLayout.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\CreateLayout.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\CreateLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T19:43:45.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Company\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T00:50:13.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "Company\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAC4AAAAgMzMzMzMrwC4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T23:41:04.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Company\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-20T00:44:41.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\Entities\\ApplicationUser.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T00:31:23.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "SignIn.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Auth\\SignIn.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Auth\\SignIn.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Auth\\SignIn.cshtml",
+              "RelativeToolTip": "Company\\Views\\Auth\\SignIn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T17:19:47.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Company\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Company\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T16:09:05.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "sign.css",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\sign.css",
+              "RelativeDocumentMoniker": "Company\\wwwroot\\css\\sign.css",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\sign.css",
+              "RelativeToolTip": "Company\\wwwroot\\css\\sign.css",
+              "ViewState": "AgIAALkAAAAAAAAAAIBJwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-28T01:16:35.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "20250728010514_AddIdentityModule.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250728010514_AddIdentityModule.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250728010514_AddIdentityModule.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250728010514_AddIdentityModule.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250728010514_AddIdentityModule.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwEYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T01:05:16.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAawAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T13:59:19.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Linkdev.Ikea.DAL.csproj",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\Linkdev.Ikea.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-20T13:15:51.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T13:50:15.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\unitofwork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\unitofwork\\UnitOfWork.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\unitofwork\\UnitOfWork.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\unitofwork\\UnitOfWork.cs",
+              "ViewState": "AgIAAA4AAACAmZmZmZkdwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T13:51:38.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IDepartmentRepoistory.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IDepartmentRepoistory.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\interfaces\\IDepartmentRepoistory.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\interfaces\\IDepartmentRepoistory.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\interfaces\\IDepartmentRepoistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T04:09:38.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\services\\IDepartmentService.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\services\\IDepartmentService.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\services\\IDepartmentService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:44:04.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\Gender.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\Entities\\Gender.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\Gender.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\Entities\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:51:41.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "employees.json",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\employees.json",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\employees.json",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\employees.json",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\employees.json",
+              "ViewState": "AgIAABUBAAAAAAAAAMBdwCcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-23T20:28:08.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "GenderConverter.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\GenderConverter.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\GenderConverter.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\GenderConverter.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\GenderConverter.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T21:35:43.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "BaseConfiguarations.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseConfiguarations.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseConfiguarations.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseConfiguarations.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseConfiguarations.cs",
+              "ViewState": "AgIAAAoAAADAzMzMzMwYwA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T15:42:53.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "EmployeeType.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\EmployeeType.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\Entities\\EmployeeType.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\Entities\\EmployeeType.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\Entities\\EmployeeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:56:41.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "EmployeeTypeConverter.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\EmployeeTypeConverter.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\common\\EmployeeTypeConverter.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\common\\EmployeeTypeConverter.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\common\\EmployeeTypeConverter.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T21:05:58.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "departments.json",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\departments.json",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\departments.json",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\departments.json",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\seeds\\departments.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-21T03:59:22.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DepartmentConfigurations.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\DepartmentConfigurations.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\DepartmentConfigurations.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\DepartmentConfigurations.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\DepartmentConfigurations.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIBZwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T14:59:23.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "BaseAuidtableConfigurations.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseAuidtableConfigurations.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseAuidtableConfigurations.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseAuidtableConfigurations.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\configurations\\common\\BaseAuidtableConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T15:50:26.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UpdateDepartment.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\UpdateDepartment.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\UpdateDepartment.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\UpdateDepartment.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\UpdateDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T15:44:24.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "UpdateDepartmentViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\UpdateDepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Department\\UpdateDepartmentViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\UpdateDepartmentViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Department\\UpdateDepartmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T23:29:22.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "CreateDepartmentViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\CreateDepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Department\\CreateDepartmentViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\CreateDepartmentViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Department\\CreateDepartmentViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T19:15:28.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "DepartmentDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\DepartmentDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Department\\DepartmentDetailsViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\DepartmentDetailsViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Department\\DepartmentDetailsViewModel.cs",
+              "ViewState": "AgIAAAEAAACAZmZmZmb2vyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T13:33:30.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "DetailsLayout.cshtml",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\DetailsLayout.cshtml",
+              "RelativeDocumentMoniker": "Company\\Views\\Shared\\DetailsLayout.cshtml",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\Views\\Shared\\DetailsLayout.cshtml",
+              "RelativeToolTip": "Company\\Views\\Shared\\DetailsLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T13:56:19.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "details.css",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\details.css",
+              "RelativeDocumentMoniker": "Company\\wwwroot\\css\\details.css",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\details.css",
+              "RelativeToolTip": "Company\\wwwroot\\css\\details.css",
+              "ViewState": "AgIAAL4AAAAAMjMzMzMLwMoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-22T14:07:01.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "DepartmentViewModel.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\DepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Department\\DepartmentViewModel.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Department\\DepartmentViewModel.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Department\\DepartmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T00:18:11.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Company\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Company\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAEAAADwMjMzMzMbwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-22T01:26:48.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Index.css",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\Index.css",
+              "RelativeDocumentMoniker": "Company\\wwwroot\\css\\Index.css",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\wwwroot\\css\\Index.css",
+              "RelativeToolTip": "Company\\wwwroot\\css\\Index.css",
+              "ViewState": "AgIAAKsAAAAoAAAAAIBZwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-22T00:32:22.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\DepartmentDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\DepartmentDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T14:46:26.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "CreateDepartmentDto.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\CreateDepartmentDto.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\CreateDepartmentDto.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\CreateDepartmentDto.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\CreateDepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T15:34:54.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "DepartmentDetails.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\DepartmentDetails.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.BLL\\models\\DepartmentDetails.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.BLL\\models\\DepartmentDetails.cs",
+              "RelativeToolTip": "Linkdev.Ikea.BLL\\models\\DepartmentDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T15:07:31.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "20250720223424_database start.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720223424_database start.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720223424_database start.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720223424_database start.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720223424_database start.cs",
+              "ViewState": "AgIAABUAAACAmZmZmZktwBoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T22:34:25.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "20250720221715_database start.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs",
+              "RelativeDocumentMoniker": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs",
+              "RelativeToolTip": "Linkdev.Ikea.DAL\\persistence\\Data\\migrations\\20250720221715_database start.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T22:17:20.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee.cs",
+              "RelativeDocumentMoniker": "Company\\ViewModels\\Employee.cs",
+              "ToolTip": "D:\\final mvc\u0026API\\Company\\Company\\ViewModels\\Employee.cs",
+              "RelativeToolTip": "Company\\ViewModels\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T23:23:59.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 148,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 492,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

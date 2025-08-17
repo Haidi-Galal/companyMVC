@@ -1,0 +1,233 @@
+﻿@using Company.ViewModels.Employee
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model EmployeeCreateViewModel
+@{
+}
+
+
+    <div class="form-container">
+        <div class="form-header">
+            <h1>Employee Registration</h1>
+            <p>Please fill in all required information</p>
+        </div>
+
+        <div class="success-message" id="successMessage">
+            Employee information submitted successfully!
+        </div>
+
+        <form id="employeeForm" novalidate>
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="firstName" class="required">First Name</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                    <div class="error-message" id="firstNameError">First name is needed</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName" class="required">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                    <div class="error-message" id="lastNameError">Last name is needed</div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Enter full address"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="age" class="required">Age</label>
+                    <input type="number" id="age" name="age" min="18" max="20" required>
+                    <div class="error-message" id="ageError">Age must be between 18 and 20</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="image">Profile Image URL</label>
+                    <input type="url" id="image" name="image" placeholder="https://example.com/image.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com">
+                    <div class="error-message" id="emailError">Please enter a valid email address</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="salary" class="required">Salary</label>
+                    <input type="number" id="salary" name="salary" step="0.01" min="0" required>
+                    <div class="error-message" id="salaryError">Salary is required</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="+1 (555) 123-4567">
+                </div>
+
+            <div class="form-group">
+                <label asp-for="@Model.depid">Department</label>
+                <select asp-for="@Model.depid" asp-items="Model.Departments" class="form-control">
+                    <option value="">-- Select Department --</option>
+                </select>
+                <span asp-validation-for="@Model.depid" class="text-danger"></span>
+            </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="male" name="gender" value="Male">
+                            <label for="male">Male</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="female" name="gender" value="Female">
+                            <label for="female">Female</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="other" name="gender" value="Other">
+                            <label for="other">Other</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Employee Type</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="fullTime" name="employeeType" value="FullTime">
+                            <label for="fullTime">Full Time</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="partTime" name="employeeType" value="PartTime">
+                            <label for="partTime">Part Time</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="contract" name="employeeType" value="Contract">
+                            <label for="contract">Contract</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="isActive" name="isActive" checked>
+                        <label for="isActive">Is Active Employee</label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Register Employee</button>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('employeeForm');
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+        function showError(fieldId, show = true) {
+            const field = document.getElementById(fieldId);
+            const errorElement = document.getElementById(fieldId + 'Error');
+            
+            if (show) {
+                field.classList.add('error');
+                errorElement.classList.add('show');
+            } else {
+                field.classList.remove('error');
+                errorElement.classList.remove('show');
+            }
+        }
+
+        function validateField(fieldId, validator) {
+            const field = document.getElementById(fieldId);
+            const isValid = validator(field.value);
+            showError(fieldId, !isValid);
+            return isValid;
+        }
+
+        // Real-time validation
+        document.getElementById('firstName').addEventListener('blur', function() {
+            validateField('firstName', value => value.trim() !== '');
+        });
+
+        document.getElementById('lastName').addEventListener('blur', function() {
+            validateField('lastName', value => value.trim() !== '');
+        });
+
+        document.getElementById('age').addEventListener('blur', function() {
+            validateField('age', value => {
+                const age = parseInt(value);
+                return age >= 18 && age <= 20;
+            });
+        });
+
+        document.getElementById('email').addEventListener('blur', function() {
+            const email = this.value.trim();
+            if (email !== '') {
+                validateField('email', value => emailRegex.test(value));
+            } else {
+                showError('email', false);
+            }
+        });
+
+        document.getElementById('salary').addEventListener('blur', function() {
+            validateField('salary', value => value !== '' && parseFloat(value) >= 0);
+        });
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isFormValid = true;
+
+            // Validate required fields
+            isFormValid &= validateField('firstName', value => value.trim() !== '');
+            isFormValid &= validateField('lastName', value => value.trim() !== '');
+            isFormValid &= validateField('age', value => {
+                const age = parseInt(value);
+                return age >= 18 && age <= 20;
+            });
+            isFormValid &= validateField('salary', value => value !== '' && parseFloat(value) >= 0);
+
+            // Validate email if provided
+            const email = document.getElementById('email').value.trim();
+            if (email !== '') {
+                isFormValid &= validateField('email', value => emailRegex.test(value));
+            }
+
+            if (isFormValid) {
+                // Show success message
+                document.getElementById('successMessage').style.display = 'block';
+                
+                // Collect form data
+                const formData = new FormData(form);
+                const data = {};
+                for (let [key, value] of formData.entries()) {
+                    data[key] = value;
+                }
+                
+                // Add checkbox value
+                data.isActive = document.getElementById('isActive').checked;
+                
+                console.log('Form submitted with data:', data);
+                
+                // Reset form after successful submission
+                setTimeout(() => {
+                    form.reset();
+                    document.getElementById('successMessage').style.display = 'none';
+                    // Clear any error states
+                    document.querySelectorAll('.error').forEach(el => el.classList.remove('error'));
+                    document.querySelectorAll('.error-message.show').forEach(el => el.classList.remove('show'));
+                }, 3000);
+            }
+        });
+
+        // Clear error on input
+        form.addEventListener('input', function(e) {
+            if (e.target.classList.contains('error')) {
+                e.target.classList.remove('error');
+                const errorElement = document.getElementById(e.target.id + 'Error');
+                if (errorElement) {
+                    errorElement.classList.remove('show');
+                }
+            }
+        });
+    </script>

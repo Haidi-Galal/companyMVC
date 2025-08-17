@@ -1,0 +1,248 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model CreateDepartmentViewModel
+@{
+    ViewBag.Title = "Create New Department";
+    Layout = "CreateLayout"; // Assuming you have a layout for create pages
+}
+
+@if (!(TempData["Message"] == null && string.IsNullOrEmpty(TempData["Message"] as string)))
+{
+    <div class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          
+            <small>@DateTime.UtcNow</small>
+            <button type="button" class="ml-2 mb-1 close" data-dismiss="toast" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="toast-body">
+           @TempData["Message"]
+        </div>
+    </div>
+
+
+    
+}
+
+    <div class="container">
+        <div class="header">
+            <a class="back-button"  asp-action="Index">← Back to List</a>
+            <br />
+            <br />
+            <h1>Create New Department</h1>
+            <p>Add a new department to your organization</p>
+        </div>
+
+        <div class="content">
+           
+
+                <form id="createDepartmentForm" novalidate asp-action="create">
+                    <div class="form-group">
+                        <label asp-for=Name class="required">Department Name</label>
+                        <div class="input-group">
+                            <input type="text"
+                                 asp-for=Name
+                                  
+                                   class="form-control has-icon"
+                                   placeholder="Enter department name"
+                                   maxlength="100"
+                                   required>
+                            <span class="input-icon">🏢</span>
+                        </div>
+                        <div class="error-message" id="nameError">Department name is required.</div>
+                        <div class="form-help">Maximum 100 characters</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label  asp-for=Code class="required">Department Code</label>
+                        <div class="input-group">
+                            <input type="text"
+                                   asp-for=Code
+                                   class="form-control has-icon"
+                                   placeholder="Enter department code (e.g., DEPT001)"
+                                   maxlength="20"
+                                   pattern="[A-Z0-9]+"
+                                   style="text-transform: uppercase;"
+                                   required>
+                            <span class="input-icon">🏷️</span>
+                        </div>
+                        <div class="error-message" id="codeError">Department Code is required.</div>
+                        <div class="form-help">Use uppercase letters and numbers only (e.g., DEPT001, HR, IT)</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="CreationDate" class="required">Creation Date</label>
+                        <div class="input-group">
+                            <input type="date"
+                                  asp-for="CreationDate"
+                                   id="creationDate"
+                                  
+                                   class="form-control has-icon"
+                                   required>
+                            <span class="input-icon">📅</span>
+                        </div>
+                        <div class="error-message" id="dateError">Creation date is required.</div>
+                        <div class="form-help">Select the department creation date</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label asp-for="Description">Description</label>
+                <textarea asp-for="Description"
+                                  class="form-control"
+                                  placeholder="Enter department description (optional)"
+                                  maxlength="500"
+                                  rows="4"></textarea>
+                        <div class="form-help">Optional - Maximum 500 characters</div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
+                            <span id="submitText">Create Department</span>
+                        </button>
+                        <button type="button" class="btn btn-secondary" onclick="resetForm()">
+                            Reset Form
+                        </button>
+                        <a  asp-action="Index" class="btn btn-secondary" onclick="goBack()">
+                            Cancel
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+ 
+
+    <script>
+        // Set today's date as default
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('creationDate').value = today;
+        });
+
+        // Auto-uppercase the department code
+        document.getElementById('departmentCode').addEventListener('input', function(e) {
+            e.target.value = e.target.value.replace(/[^A-Z0-9]/g, '').toUpperCase();
+        });
+
+        // Form validation
+        function validateForm() {
+            let isValid = true;
+            const form = document.getElementById('createDepartmentForm');
+
+            // Reset all error states
+            document.querySelectorAll('.form-control').forEach(control => {
+                control.classList.remove('error');
+            });
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.classList.remove('show');
+            });
+
+            // Validate department name
+            const name = document.getElementById('departmentName');
+            if (!name.value.trim()) {
+                showError('departmentName', 'nameError', 'Department name is required.');
+                isValid = false;
+            } else if (name.value.trim().length < 2) {
+                showError('departmentName', 'nameError', 'Department name must be at least 2 characters long.');
+                isValid = false;
+            }
+
+            // Validate department code
+            const code = document.getElementById('departmentCode');
+            if (!code.value.trim()) {
+                showError('departmentCode', 'codeError', 'Department Code is required.');
+                isValid = false;
+            } else if (code.value.length < 2) {
+                showError('departmentCode', 'codeError', 'Department code must be at least 2 characters long.');
+                isValid = false;
+            } else if (!/^[A-Z0-9]+$/.test(code.value)) {
+                showError('departmentCode', 'codeError', 'Department code must contain only uppercase letters and numbers.');
+                isValid = false;
+            }
+
+            // Validate creation date
+            const creationDate = document.getElementById('creationDate');
+            if (!creationDate.value) {
+                showError('creationDate', 'dateError', 'Creation date is required.');
+                isValid = false;
+            } else {
+                const selectedDate = new Date(creationDate.value);
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+
+                if (selectedDate > today) {
+                    showError('creationDate', 'dateError', 'Creation date cannot be in the future.');
+                    isValid = false;
+                }
+            }
+
+            return isValid;
+        }
+
+        function showError(fieldId, errorId, message) {
+            const field = document.getElementById(fieldId);
+            const error = document.getElementById(errorId);
+
+            field.classList.add('error');
+            error.textContent = message;
+            error.classList.add('show');
+        }
+
+       
+        // Real-time validation
+        document.getElementById('departmentName').addEventListener('blur', function() {
+            if (this.value.trim()) {
+                this.classList.remove('error');
+                document.getElementById('nameError').classList.remove('show');
+            }
+        });
+
+        document.getElementById('departmentCode').addEventListener('blur', function() {
+            if (this.value.trim() && /^[A-Z0-9]+$/.test(this.value) && this.value.length >= 2) {
+                this.classList.remove('error');
+                document.getElementById('codeError').classList.remove('show');
+            }
+        });
+
+        document.getElementById('creationDate').addEventListener('blur', function() {
+            if (this.value) {
+                this.classList.remove('error');
+                document.getElementById('dateError').classList.remove('show');
+            }
+        });
+
+        function resetForm() {
+            document.getElementById('createDepartmentForm').reset();
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('creationDate').value = today;
+
+            // Clear all error states
+            document.querySelectorAll('.form-control').forEach(control => {
+                control.classList.remove('error');
+            });
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.classList.remove('show');
+            });
+            document.getElementById('successMessage').classList.remove('show');
+        }
+
+        
+        }
+
+        // Prevent form submission on Enter key in input fields (except textarea)
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && e.target.type !== 'textarea') {
+                if (e.target.form) {
+                    e.preventDefault();
+                    const submitBtn = e.target.form.querySelector('button[type="submit"]');
+                    if (submitBtn && !submitBtn.disabled) {
+                        submitBtn.click();
+                    }
+                }
+            }
+        });
+    </script>
+
+
+

@@ -1,0 +1,15 @@
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\bin\Debug\net8.0\Linkdev.Ikea.BLL.deps.json
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\bin\Debug\net8.0\Linkdev.Ikea.BLL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\bin\Debug\net8.0\Linkdev.Ikea.BLL.pdb
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\bin\Debug\net8.0\Linkdev.Ikea.DAL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\bin\Debug\net8.0\Linkdev.Ikea.DAL.pdb
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.csproj.AssemblyReference.cache
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.AssemblyInfoInputs.cache
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.AssemblyInfo.cs
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.csproj.CoreCompileInputs.cache
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev..611F408E.Up2Date
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\refint\Linkdev.Ikea.BLL.dll
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\Linkdev.Ikea.BLL.pdb
+D:\final mvc&API\Company\Linkdev.Ikea.BLL\obj\Debug\net8.0\ref\Linkdev.Ikea.BLL.dll

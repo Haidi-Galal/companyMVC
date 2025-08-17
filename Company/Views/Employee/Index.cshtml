@@ -1,0 +1,214 @@
+﻿@using Company.ViewModels.Employee
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model PaginatedEmployeeViewModel
+@{
+    Layout = "_EmoloyeeIndexLayout1";
+    ViewData["Title"] = "Employee Management";
+}
+
+<div class="container">
+    <div class="header">
+        <h1>Employee Management</h1>
+        <a href="#" class="add-btn" onclick="addEmployee()">+ Add Employee</a>
+    </div>
+
+    <div class="table-container">
+        <table id="employeeTable">
+            <thead>
+                <tr>
+                    @if (Model.Emoployees != null && Model.Emoployees.Any())
+                    {
+                        <th>@Html.DisplayNameFor(e => e.Emoployees.First().FullName)</th>
+                        <th>@Html.DisplayNameFor(e => e.Emoployees.First().Email)</th>
+                        <th>@Html.DisplayNameFor(e => e.Emoployees.First().PhoneNumber)</th>
+                        <th>@Html.DisplayNameFor(e => e.Emoployees.First().DepartmentName)</th>
+                    }
+                    else
+                    {
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Phone Number</th>
+                        <th>Department Name</th>
+                    }
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Emoployees != null && Model.Emoployees.Any())
+                {
+                    foreach (var employee in Model.Emoployees)
+                    {
+                        <tr>
+                            <td>@employee.FullName</td>
+                            <td>@employee.Email</td>
+                            <td>@employee.PhoneNumber</td>
+                            <td>@employee.DepartmentName</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <a href="#" class="btn btn-details" onclick="viewDetails(@employee.Id)">Details</a>
+                                    <a href="#" class="btn btn-update" onclick="updateEmployee(@employee.Id)">Update</a>
+                                    <a href="#" class="btn btn-delete" onclick="deleteEmployee(@employee.Id)">Delete</a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" style="text-align: center; padding: 20px;">No employees found</td>
+                    </tr>
+                }
+                
+            
+                     
+            
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination">
+        <div class="pagination-info">
+            Page <span id="currentPage">@Model.PageIndex</span> of <span id="totalPages">@Model.TotalPages</span>
+            (<span id="totalRecords">@Model.TotalCount</span> employees)
+        </div>
+
+        <div class="pagination-controls">
+            <a href="#" class="page-btn" onclick="changePage(1)" id="firstBtn">First</a>
+            <a href="#" class="page-btn" onclick="changePage(@(Model.PageIndex - 1))" id="prevBtn">Previous</a>
+            
+            @* Generate page numbers dynamically *@
+            @{
+                int startPage = Math.Max(1, Model.PageIndex - 2);
+                int endPage = Math.Min(Model.TotalPages, Model.PageIndex + 2);
+            }
+            
+            @for (int i = startPage; i <= endPage; i++)
+            {
+                <a href="#" class="page-btn @(i == Model.PageIndex ? "active" : "")" onclick="changePage(@i)">@i</a>
+            }
+            
+            <a href="#" class="page-btn" onclick="changePage(@(Model.PageIndex + 1))" id="nextBtn">Next</a>
+            <a href="#" class="page-btn" onclick="changePage(@Model.TotalPages)" id="lastBtn">Last</a>
+        </div>
+        <div class="page-size-selector">
+            <label for="pageSize">Items per page:</label>
+            <select id="pageSize" onchange="changePageSize()">
+                <option value="1" selected="@(Model.PageSize == 1  ? "selected" : null)">1</option>
+                <option value="5" selected="@(Model.PageSize == 5  ? "selected" : null)">5</option>
+                <option value="10" selected="@(Model.PageSize == 10 ? "selected" : null)">10</option>
+                <option value="25" selected="@(Model.PageSize == 25 ? "selected" : null)">25</option>
+                <option value="50" selected="@(Model.PageSize == 50 ? "selected" : null)">50</option>
+
+            </select>
+        </div>
+
+
+    </div>
+</div>
+
+<script>
+    // Global variables for pagination - Get values from server model
+    let currentPageIndex = @Model.PageIndex;
+    let currentPageSize = @Model.PageSize;
+    let totalPagesCount = @Model.TotalPages;
+    let totalRecords = @Model.TotalCount;
+
+    // Function to navigate to different pages
+    function changePage(pageIndex) {
+        if (pageIndex < 1 || pageIndex > totalPagesCount) {
+            return;
+        }
+
+        currentPageIndex = pageIndex;
+
+        // Redirect to your controller action with pagination parameters
+        window.location.href = `/Employee/?pageIndex=${pageIndex}&pageSize=${currentPageSize}`;
+    }
+
+    // Function to change page size
+    function changePageSize() {
+        const pageSizeSelect = document.getElementById('pageSize');
+        currentPageSize = parseInt(pageSizeSelect.value);
+        currentPageIndex = 1; // Reset to first page when changing page size
+
+        // Redirect to your controller action with new page size
+        window.location.href = `/Employee/?pageIndex=${currentPageIndex}&pageSize=${currentPageSize}`;
+    }
+
+    // Action button functions
+    function addEmployee() {
+        // Redirect to add employee page
+        window.location.href = '/Employee/Create';
+    }
+
+    function viewDetails(employeeId) {
+        // Redirect to employee details page
+        window.location.href = `/Employee/GetEmployeeDetails/${employeeId}`;
+    }
+
+    function updateEmployee(employeeId) {
+        // Redirect to edit employee page
+        window.location.href = `/Employee/Edit/${employeeId}`;
+    }
+
+    function deleteEmployee(employeeId) {
+        if (confirm('Are you sure you want to delete this employee?')) {
+            // You can either redirect to a delete confirmation page or make an AJAX call
+            window.location.href = `/Employee/Delete/${employeeId}`;
+        }
+    }
+
+    // Initialize page on load
+    document.addEventListener('DOMContentLoaded', function() {
+        updatePaginationDisplay();
+    });
+
+    // Function to update pagination display
+    function updatePaginationDisplay() {
+        document.getElementById('currentPage').textContent = currentPageIndex;
+        document.getElementById('totalPages').textContent = totalPagesCount;
+        document.getElementById('totalRecords').textContent = totalRecords;
+
+        // Update active page button
+        const pageButtons = document.querySelectorAll('.page-btn');
+        pageButtons.forEach(btn => {
+            btn.classList.remove('active');
+            if (btn.textContent == currentPageIndex) {
+                btn.classList.add('active');
+            }
+        });
+
+        // Disable/enable navigation buttons
+        const firstBtn = document.getElementById('firstBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const lastBtn = document.getElementById('lastBtn');
+
+        if (currentPageIndex <= 1) {
+            firstBtn.style.opacity = '0.5';
+            prevBtn.style.opacity = '0.5';
+            firstBtn.style.cursor = 'not-allowed';
+            prevBtn.style.cursor = 'not-allowed';
+        } else {
+            firstBtn.style.opacity = '1';
+            prevBtn.style.opacity = '1';
+            firstBtn.style.cursor = 'pointer';
+            prevBtn.style.cursor = 'pointer';
+        }
+
+        if (currentPageIndex >= totalPagesCount) {
+            nextBtn.style.opacity = '0.5';
+            lastBtn.style.opacity = '0.5';
+            nextBtn.style.cursor = 'not-allowed';
+            lastBtn.style.cursor = 'not-allowed';
+        } else {
+            nextBtn.style.opacity = '1';
+            lastBtn.style.opacity = '1';
+            nextBtn.style.cursor = 'pointer';
+            lastBtn.style.cursor = 'pointer';
+        }
+    }
+</script>
